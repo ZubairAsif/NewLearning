@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Detailed Demo</title>
+  <style>
+    /* 1. Box Model */
+    .box {
+      margin: 20px;
+      padding: 20px;
+      border: 3px solid #333;
+      background-color: yellow;
+    }
+
+    /* 2. Fonts & Text Styling */
+    .text-demo {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 20px;
+      font-weight: bold;
+      font-style: italic;
+      color: darkblue;
+      text-align: center;
+      text-decoration: underline;
+      letter-spacing: 3px;
+      line-height: 1.5;
+    }
+
+    /* 3. Colors */
+    .color-demo {
+      color: #ff0000; /* Hex */
+      background-color: rgba(63, 170, 63, 0.1); /* RGBA */
+    }
+
+    /* 4. Background */
+    .bg-demo {
+      background: url("cat.jpeg") center/cover;
+      color: white;
+      padding: 40px;
+      text-align: center;
+    }
+
+    /* 5. Display & Positioning */
+    .inline {
+      display: inline;
+      background: lightcoral;
+      padding: 5px;
+    }
+     .block {
+      display: block;
+      background: lightblue;
+      padding: 5px;
+      margin-top: 5px;
+    }
+    .position-box {
+      position: relative;
+      background: lightgreen;
+      width: 200px;
+      height: 200px;
+      margin: 20px;
+    }
+    .position-child {
+      position: absolute;
+      top: 50px;
+      left: 50px;
+      background: orange;
+      padding: 10px;
+    }
+
+    /* 6. Lists & Tables */
+    ul {
+      list-style-type: square;
+    }
+    table {
+      border-collapse: collapse;
+      margin-top: 10px;
+      width: 50%;
+    }
+    table, th, td {
+      border: 1px solid black;
+      padding: 8px;
+    }
+    th {
+      text-align: left;
+      background: #f2f2f2;
+    }
+
+    /* 7. Advanced Styling */
+    .shadow-text {
+      text-shadow: 2px 2px 5px gray;
+      font-size: 24px;
+    }
+     .shadow-box {
+      width: 150px;
+      height: 100px;
+      background: lightpink;
+      box-shadow: 5px 5px 15px rgba(0,0,0,0.4);
+      margin: 20px;
+    }
+    .transition-box {
+      width: 100px;
+      height: 100px;
+      background: steelblue;
+      transition: all 0.5s ease;
+    }
+    .transition-box:hover {
+      transform: rotate(45deg);
+      background: rgb(219, 154, 13);
+    }
+    .opacity-box {
+      width: 100px;
+      height: 100px;
+      background: purple;
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <h1>CSS Detailed Examples</h1>
+
+  <!-- <h2>1. Box Model</h2>
+  <div class="box">This is a box with margin, padding, and border.</div> -->
+
+  <!-- <h2>2. Fonts & Text Styling</h2>
+  <p class="text-demo">This is styled text dsfdsa ds fdsa f dsaf dsa fds f dsa fdsa f dsf ds f ds fdsa f dsaf dsa f dsa fdsa f sad fsad f dsa fsad f sad fdsa f sad f dsaf ads f dsa fsad f sda fdsa f sda fsa df as df sad fdsa f sad fa dsf ds f sadf dsa f</p> -->
+
+  <!-- <h2>3. Colors</h2>
+  <p class="color-demo">Text with hex color and background with RGBA</p> -->
+
+  <!-- <h2>4. Background</h2>
+  <div class="bg-demo">Background image with cover</div> -->
+
+  <!-- <h2>5. Display & Positioning</h2>
+  <span class="inline">Inline</span>
+  <span class="inline">Elements</span>
+  <div class="block">Block Element</div>
+  <div class="position-box">
+    Parent Box (Relative)
+    <div class="position-child">Child (Absolute)</div>
+  </div> -->
+
+  <!-- <h2>6. Lists & Tables</h2>
+  <ul>
+    <li>Apple</li>
+    <li>Banana</li>
+    <li>Cherry</li>
+  </ul>
+  <table>
+    <tr>
+      <th>Name</th>
+      <th>Age</th>
+    </tr>
+    <tr>
+      <td>Zubair</td>
+      <td>25</td>
+    </tr>
+    <tr>
+      <td>Ali</td>
+      <td>28</td>
+    </tr>
+  </table> -->
+
+  <!-- <h2>7. Advanced Styling</h2> -->
+  <!-- <p class="shadow-text">Text with shadow</p> -->
+  <!-- <div class="shadow-box">Box with shadow</div> -->
+  <div class="transition-box"></div>
+  <div class="opacity-box"></div>
+</body>
+</html>

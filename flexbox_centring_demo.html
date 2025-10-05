@@ -1,0 +1,78 @@
+<!-- save as flex-center.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Flexbox Centering Demo</title>
+<style>
+  /* Base page styles */
+  html,body { height:100%; margin:0; font-family: Arial, sans-serif; background:#f3f4f6; }
+  .demo { max-width:900px; margin:24px auto; background:#fff; padding:18px; border-radius:8px; box-shadow:0 6px 18px rgba(0,0,0,0.06); }
+  h1 { margin:0 0 12px 0; font-size:18px; }
+  p.small { color:#555; margin-top:0; font-size:13px; }
+
+  /* The container we'll transform */
+  .center-demo {
+    border: 2px dashed #d1d5db;
+    height: 55vh;                /* change viewport height to see behavior */
+    padding: 12px;
+    /* START: no flex properties — STEP 0 (initial state) */
+  }
+
+  /* ---------------------------
+     STEP 1 — UNCOMMENT FOR CENTERING
+     (uncomment the block below to make the demo container a flexbox
+      and center its child both horizontally and vertically)
+  -----------------------------*/
+  
+  /* .center-demo {
+    display: flex;
+    justify-content: center;   
+    align-items: center;      
+  } */
+ 
+
+  /* ---------------------------
+     STEP 2 — UNCOMMENT TO CHANGE DIRECTION & GAP
+     (shows flex-direction and gap)
+  -----------------------------*/
+  
+  /* .center-demo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  } */
+ 
+
+  /* The box we'll center */
+  .box {
+    width: 180px;
+    height: 110px;
+    background: linear-gradient(135deg,#10b981,#059669);
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:8px;
+    font-weight:700;
+    box-shadow: 0 6px 12px rgba(5,150,105,0.15);
+  }
+
+  .hint { font-size:12px; color:#6b7280; margin-top:10px; }
+</style>
+</head>
+<body>
+  <main class="demo">
+    <h1>Flexbox — Centering Demo</h1>
+    <p class="small">STEP demo: start without flex, then uncomment STEP 1 to center, then STEP 2 to show column + gap.</p>
+
+    <section class="center-demo">
+      <div class="box">Centered box</div>
+    </section>
+
+    <p class="hint">Hint: open DevTools → Elements to toggle the CSS properties live (or uncomment in your editor).</p>
+  </main>
+</body>
+</html>

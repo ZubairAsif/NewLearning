@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Advanced Table Demo</title>
+  <style>
+    table {
+      border-collapse: collapse;
+      width: 90%;
+      margin: 20px auto;
+    }
+    th, td {
+      border: 1px solid black;
+      padding: 8px;
+      text-align: center;
+    }
+    caption {
+      font-weight: bold;
+      margin: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Step 1: Basic Table -->
+
+<!-- <table>
+  <tr>
+    <th>Name</th>
+    <th>Age</th>
+    <th>dob</th>
+  </tr>
+  <tr>
+    <td>Ali</td>
+    <td>20</td>
+    <td>25 aug</td>
+  </tr>
+  <tr>
+    <td>Ahmed</td>
+    <td>22</td>
+    <td>30 sep</td>
+  </tr>
+</table> -->
+
+
+<!-- Step 2: Add Caption -->
+
+<!-- ?<table>
+  <caption>Student Information</caption>
+  <tr>
+    <th>Name</th>
+    <th>Age</th>
+  </tr>
+  <tr>
+    <td>Ali</td>
+    <td>20</td>
+  </tr>
+  <tr>
+    <td>Ahmed</td>
+    <td>22</td>
+  </tr>
+</table> -->
+
+
+<!-- Step 3: Colspan -->
+
+<!-- <table>
+  <caption>Student Info with Colspan</caption>
+  <tr>
+    <th colspan="2">Basic Info</th>
+  </tr>
+  <tr>
+    <th>Name</th>
+    <th>Age</th>
+  </tr>
+  <tr>
+    <td>Ali</td>
+    <td>20</td>
+  </tr>
+</table> -->
+
+
+<!-- Step 4: Rowspan -->
+
+<table>
+  <caption>Course Enrollment with Rowspan</caption>
+  <tr>
+    <th rowspan="2">Course</th>
+    <th>Student</th>
+  </tr>
+  <tr>
+    <td>Ali</td>
+  </tr>
+  <tr>
+    <td>Ahmed</td>
+  </tr>
+</table>
+
+
+<!-- Step 5: thead, tbody, tfoot -->
+
+<!-- <table>
+  <caption>Monthly Expenses</caption>
+  <thead>
+    <tr>
+      <th>Item</th>
+      <th>Cost</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Books</td>
+      <td>$50</td>
+    </tr>
+    <tr>
+      <td>Stationary</td>
+      <td>$20</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <th>Total</th>
+      <th>$70</th>
+    </tr>
+  </tfoot>
+</table> -->
+
+
+<!-- Step 6: Colgroup with Multiple Colors -->
+
+<!-- <table>
+  <caption>Marks Sheet with Colgroup</caption>
+  <colgroup>
+    <col style="background-color: #f9f9f9;">
+    <col style="background-color: #e0ffe0;">
+    <col style="background-color: #db0707;">
+  </colgroup>
+  <tr>
+    <th>Subject</th>
+    <th>Ali</th>
+    <th>Ahmed</th>
+  </tr>
+  <tr>
+    <td>Math</td>
+    <td>90</td>
+    <td>85</td>
+  </tr>
+  <tr>
+    <td>English</td>
+    <td>88</td>
+    <td>82</td>
+  </tr>
+</table> -->
+
+
+<!-- Step 7: Responsive Table -->
+
+<!-- <div style="overflow-x:auto;">
+  <table>
+    <caption>Responsive Example</caption>
+    <tr>
+      <th>Header 1</th>
+      <th>Header 2</th>
+      <th>Header 3</th>
+      <th>Header 4</th>
+      <th>Header 5</th>
+      <th>Header 6</th>
+      <th>Header 7</th>
+    </tr>
+    <tr>
+      <td>A</td>
+      <td>B</td>
+      <td>C</td>
+      <td>D</td>
+      <td>E</td>
+      <td>F</td>
+      <td>G</td>
+    </tr>
+  </table>
+</div> -->
+
+
+<!-- Step 8: Lengthy Table Example (Student Marks) -->
+<!--
+<table>
+  <caption>Student Marksheet</caption>
+  <thead>
+    <tr>
+      <th>Roll No</th>
+      <th>Name</th>
+      <th>Math</th>
+      <th>English</th>
+      <th>Science</th>
+      <th>Computer</th>
+      <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>101</td>
+      <td>Ali</td>
+      <td>85</td>
+      <td>90</td>
+      <td>88</td>
+      <td>92</td>
+      <td>355</td>
+    </tr>
+    <tr>
+      <td>102</td>
+      <td>Ahmed</td>
+      <td>80</td>
+      <td>85</td>
+      <td>87</td>
+      <td>89</td>
+      <td>341</td>
+    </tr>
+    <tr>
+      <td>103</td>
+      <td>Fatima</td>
+      <td>92</td>
+      <td>95</td>
+      <td>90</td>
+      <td>93</td>
+      <td>370</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <th colspan="6">Average</th>
+      <th>355</th>
+    </tr>
+  </tfoot>
+</table>
+-->
+
+<!-- Step 9: Real-World Advanced Table (Class Timetable) -->
+<!--
+<table>
+  <caption>Class Timetable</caption>
+  <thead>
+    <tr>
+      <th>Day</th>
+      <th>9-10 AM</th>
+      <th>10-11 AM</th>
+      <th>11-12 PM</th>
+      <th>12-1 PM</th>
+      <th>1-2 PM</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Monday</td>
+      <td rowspan="2">Math</td>
+      <td>English</td>
+      <td>Science</td>
+      <td colspan="2">Break</td>
+    </tr>
+    <tr>
+      <td>Tuesday</td>
+      <td>Computer</td>
+      <td>History</td>
+      <td>PE</td>
+      <td>Art</td>
+    </tr>
+    <tr>
+      <td>Wednesday</td>
+      <td>Biology</td>
+      <td colspan="2">Project Work</td>
+      <td>Math</td>
+      <td>English</td>
+    </tr>
+  </tbody>
+</table>
+-->
+
+</body>
+</html>

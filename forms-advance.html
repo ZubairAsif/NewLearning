@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Step by Step Forms Example</title>
+</head>
+<body>
+
+  <!-- Step 1: Basic form structure -->
+  <!--
+  <form action="/submit" method="post">
+  </form>
+  -->
+
+  <!-- Step 2: Add a text input (Name) -->
+  
+  <!-- <form action="/submit" method="post">
+    <label>Full Name:</label>
+    <input type="text">
+  </form> -->
+ 
+
+  <!-- Step 3: Add an email input -->
+  
+  <!-- <form action="/submit" method="post">
+    <label>Full Name:</label>
+    <input type="text" name="fullname"><br><br>
+
+    <label>Email:</label>
+    <input type="email">
+  </form> -->
+ 
+
+  <!-- Step 4: Add radio buttons (Gender) -->
+  
+  <!-- <form action="/submit" method="post">
+    <label>Full Name:</label>
+    <input type="text" name="fullname"><br><br>
+
+    <label>Email:</label>
+    <input type="email" name="email"><br><br>
+
+    <label>Gender:</label>
+    <input type="radio" name="gender" value="male"> Male
+    <input type="radio" name="gender" value="female"> Female
+  </form> -->
+ 
+
+  <!-- Step 5: Add checkboxes (Skills) -->
+  
+  <!-- <form action="/submit" method="post">
+    <label>Skills:</label>
+    <input type="checkbox" name="skills" value="html"> HTML
+    <input type="checkbox" name="skills" value="css"> CSS
+    <input type="checkbox" name="skills" value="js"> JavaScript
+  </form> -->
+ 
+
+  <!-- Step 6: Add dropdown select -->
+  
+  <!-- <form action="/submit" method="post">
+    <label>Country:</label>
+    <select name="country">
+      <option>Pakistan</option>
+      <option>India</option>
+      <option>Germany</option>
+    </select>
+  </form> -->
+ 
+
+  <!-- Step 7: Add textarea -->
+  <!--
+  <form action="/submit" method="post">
+    <label>About Yourself:</label><br>
+    <textarea name="about" rows="4" cols="40"></textarea>
+  </form>
+  -->
+
+  <!-- Step 8: Add file upload -->
+  
+  <!-- <form action="/submit" method="post">
+    <label>Upload Resume:</label>
+    <input type="file" multiple name="resume">
+  </form> -->
+ 
+
+  <!-- Step 9: Add buttons (Submit + Reset) -->
+  
+  <!-- <form action="/submit" method="post">
+    <label>Full Name:</label>
+    <input type="text" name="fullname"><br><br>
+
+    <label>Email:</label>
+    <input type="email" name="email"><br><br>
+
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+  </form> -->
+ 
+
+  <!-- Step 10: Full final form -->
+  <!-- <form action="/submit" method="post">
+    <fieldset>
+      <legend>Registration Form</legend>
+
+      <label>Full Name:</label>
+      <input type="text" name="fullname"><br><br>
+
+      <label>Email:</label>
+      <input type="email" name="email"><br><br>
+
+      <label>Gender:</label>
+      <input type="radio" name="gender" value="male"> Male
+      <input type="radio" name="gender" value="female"> Female<br><br>
+
+      <label>Skills:</label>
+      <input type="checkbox" name="skills" value="html"> HTML
+      <input type="checkbox" name="skills" value="css"> CSS
+      <input type="checkbox" name="skills" value="js"> JavaScript<br><br>
+
+      <label>Country:</label>
+      <select name="country">
+        <option>Pakistan</option>
+        <option>India</option>
+        <option>Germany</option>
+      </select><br><br>
+
+      <label>About Yourself:</label><br>
+      <textarea name="about" rows="4" cols="40"></textarea><br><br>
+
+      <label>Upload Resume:</label>
+      <input type="file" name="resume"><br><br>
+
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </fieldset>
+  </form> -->
+
+  <!-- Multiple Fieldsets -->
+   <form action="/submit" method="post">
+
+    <!-- First Fieldset: Personal Information -->
+    <fieldset>
+      <legend>Personal Information</legend>
+
+      <label>Full Name:</label>
+      <input type="text" name="fullname"><br><br>
+
+      <label>Email:</label>
+      <input type="email" name="email"><br><br>
+
+      <label>Date of Birth:</label>
+      <input type="date" name="dob"><br><br>
+
+      <label>Gender:</label>
+      <input type="radio" name="gender" value="male"> Male
+      <input type="radio" name="gender" value="female"> Female
+    </fieldset>
+    <br>
+
+    <!-- Second Fieldset: Address -->
+    <fieldset>
+      <legend>Address</legend>
+
+      <label>Street:</label>
+      <input type="text" name="street"><br><br>
+
+      <label>City:</label>
+      <input type="text" name="city"><br><br>
+
+      <label>Country:</label>
+      <select name="country">
+        <option>Pakistan</option>
+        <option>India</option>
+        <option>Germany</option>
+      </select>
+    </fieldset>
+    <br>
+
+    <!-- Third Fieldset: Account Information -->
+    <fieldset>
+      <legend>Account Information</legend>
+
+      <label>Username:</label>
+      <input type="text" name="username"><br><br>
+
+      <label>Password:</label>
+      <input type="password" name="password"><br><br>
+
+      <label>Upload Profile Picture:</label>
+      <input type="file" name="profilepic"><br><br>
+
+      <label>About Yourself:</label><br>
+      <textarea name="about" rows="4" cols="40"></textarea>
+    </fieldset>
+    <br>
+
+    <!-- Fourth Fieldset: Final Actions -->
+    <fieldset>
+      <legend>Submit</legend>
+      <button type="submit">Register</button>
+      <button type="reset">Reset</button>
+    </fieldset>
+
+  </form>
+
+</body>
+</html>

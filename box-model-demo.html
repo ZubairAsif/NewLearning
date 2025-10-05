@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Box Model Demo</title>
+  <style>
+    /* ===========================
+       Base styling for the page
+       =========================== */
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f7fb;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .demo-area {
+      background: #e9eef5; /* margin area will be visible here */
+      padding: 24px;
+      width: 80%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .box {
+      width: 200px;       /* content width */
+      background: #fff8dc; /* highlight CONTENT area (pale yellow) */
+      transition: all 0.3s ease;
+    }
+
+    .box .content {
+      text-align: center;
+      padding: 8px;
+      font-size: 16px;
+    }
+
+    /* =========================
+       STEP 2 — Add PADDING
+       Uncomment this block
+    --------------------------- */
+    /*
+    .box {
+      padding: 24px;       // space between content and border
+      background: #d1f7d1; // green = padding area
+    }
+    */
+
+    /* =========================
+       STEP 3 — Add BORDER
+       Uncomment this block
+    --------------------------- */
+    /*
+    .box {
+      border: 8px solid #2563eb; // blue border
+    }
+    */
+
+    /* =========================
+       STEP 4 — Add MARGIN
+       Uncomment this block
+    --------------------------- */
+    /*
+    .box {
+      margin: 30px; // space outside the box
+    }
+    */
+
+    /* =========================
+       STEP 5 — Box-sizing
+       Uncomment this block
+    --------------------------- */
+    /*
+    .box {
+      box-sizing: border-box; // includes padding & border inside width
+    }
+    */
+
+    /* =========================
+       STEP 6 — Visual Labels
+       Uncomment this block
+    --------------------------- */
+    /*
+    .box {
+      outline: 3px dashed rgba(0,0,0,0.2);
+      position: relative;
+    }
+    .box::before {
+      content: "MARGIN";
+      position: absolute;
+      top: -25px;
+      left: 0;
+      font-size: 12px;
+      color: #555;
+    }
+    .box .content::after {
+      content: "CONTENT";
+      display: block;
+      font-size: 12px;
+      color: #333;
+      margin-top: 8px;
+    }
+    */
+  </style>
+</head>
+<body>
+  <div class="demo-area">
+    <div class="box">
+      <div class="content">CONTENT</div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,101 @@
+    /* =====================
+       BASE STYLES
+       ===================== */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    /* =====================
+       MODULE 1: TYPOGRAPHY
+       Uncomment this block when teaching Typography
+       ===================== */
+    
+    /* h1 {
+      color: darkblue;
+      text-align: center;
+    }
+    h2 {
+      color: green;
+      border-bottom: 2px solid #ccc;
+      padding-bottom: 4px;
+    } */
+    p {
+      line-height: 5.6;
+      font-size: 16px;
+    } 
+   
+
+    /* =====================
+       MODULE 2: LINKS & IMAGES
+       Uncomment this block when teaching Links & Images
+       ===================== */
+    
+    a {
+      color: blue;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+      color: darkred;
+    }
+
+    img {
+      max-width: 400;
+      border-radius: 12px;
+      box-shadow: 15px 15px 0 rgba(212, 14, 14, 0.2);
+    } 
+   
+
+    /* =====================
+       MODULE 3: LISTS & TABLES
+       Uncomment this block when teaching Lists & Tables
+       ===================== */
+    
+    ul {
+      list-style-type: square;
+      padding-left: 20px;
+    }
+    ol {
+      color: darkred;
+      padding-left: 20px;
+    }
+   
+    /* table {
+      border-collapse: collapse;
+      width: 80%;
+      margin: 40px auto;
+    }
+    th, td {
+      border: 1px solid #999;
+      padding: 8px 12px;
+      text-align: center;
+    }
+    th {
+      background: #eee;
+    } */
+    
+    /* margin: 20px auto; */
+    
+
+    /* =====================
+       MODULE 4: LAYOUT (FLEXBOX)
+       Uncomment this block when teaching Layout
+       ===================== */
+    /*
+    .container {
+      display: flex;
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .box {
+      flex: 1;
+      padding: 20px;
+      background: #dbeafe; 
+      border: 1px solid #2563eb;
+      text-align: center;
+      font-weight: bold;
+    }
+    */
